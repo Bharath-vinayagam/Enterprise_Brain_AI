@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+# ChromaDB
+chroma_db/
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# PDFs (optional)
+# data/aws/*.pdf
